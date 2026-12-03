@@ -549,9 +549,133 @@
 
 <script>
 // date = date surfaced/added; publishedDate = actual article publication date
-const LAST_UPDATED = "2026-12-01";
-const LAST_CHECKED = "2026-12-01";
+const LAST_UPDATED = "2026-12-03";
+const LAST_CHECKED = "2026-12-03";
 const RESEARCH_DATA = [
+  {
+    "date": "2026-12-03",
+    "publishedDate": "2026-12-02",
+    "vertical": "both",
+    "type": "client",
+    "title": "Wells Fargo online logins fail for thousands on Dec. 2, with 2,000+ Downdetector reports and no cause given",
+    "summary": "GV Wire reported that thousands of Wells Fargo users reported problems on the morning of Dec. 2, with more than 2,000 outage reports on Downdetector as of 9:28 a.m. PT. Most users said they couldn't log into their online accounts. The article included no statement from Wells Fargo and did not give a cause or say whether service had been restored.",
+    "keyTakeawayCards": "A second Wells Fargo login outage in about two weeks makes digital reliability a live risk for any Signify message that leans on the app.",
+    "whyItMattersCards": "- Context: the archive logged Wells Fargo among five big banks with outage reports on Nov. 16, so this looks like a pattern, not a one-off.\n- Cardholders locked out of online banking can't check balances or manage their card online, which turns an IT problem into a card experience problem.\n- Shiny should ask whether any app-first Signify emails or pushes ran on Dec. 2 and hold app-led CTAs until stability is confirmed.",
+    "keyTakeawayMerchant": "Repeat banking outages hit business owners who check deposits daily, so the bank-plus-Clover bundle needs a reliability answer before it is pushed harder.",
+    "whyItMattersMerchant": "- Merchants pairing Clover with Wells Fargo business checking rely on online banking to confirm settlements and fund payroll.\n- Context: Square and Toast show seller funds inside their own apps, which doesn't depend on a bank login.\n- Shiny should flag the outage to the Merchant team before any one-relationship bundling message goes out this month.",
+    "sourceName": "GV Wire",
+    "sourceUrl": "https://gvwire.com/2026/12/02/wells-fargo-users-report-login-issues-downdetector-shows/"
+  },
+  {
+    "date": "2026-12-03",
+    "publishedDate": "2026-12-02",
+    "vertical": "cards",
+    "type": "trend",
+    "title": "PYMNTS: 84% of $1M+ SMBs use a business credit card vs. 37% of firms under $150K, and rural use trails cities 36% to 73%",
+    "summary": "PYMNTS Intelligence data published Dec. 2 shows business-specific credit card use at 84% among SMBs with $1 million or more in annual revenue, 67% for mid-revenue firms and 37% for firms at $150,000 or less, with 61% overall. In the lowest revenue group, 35% use a personal card for business, two points from their business card rate. Business card use is 73% among large-city SMBs versus 36% in rural areas.",
+    "keyTakeaway": "Signify's biggest open field is micro-businesses that run spend on personal cards, so the job is converting a habit, not winning share from other issuers.",
+    "whyItMatters": "- Among firms at $150K or less, business and personal card use sit two points apart, versus 58 points in the top revenue tier.\n- The 37-point city-rural gap makes geography a targeting lever that fits a large branch footprint.\n- Shiny should test a 'separate your business spend' message aimed at small and rural owners still using personal cards.",
+    "sourceName": "PYMNTS",
+    "sourceUrl": "https://www.pymnts.com/smbs/2026/84percent-of-smbs-with-1-million-or-more-in-revenue-use-business-credit-cards/"
+  },
+  {
+    "date": "2026-12-03",
+    "publishedDate": "2026-02-02",
+    "vertical": "cards",
+    "type": "competitor",
+    "title": "U.S. Bank's Business Shield Visa gives 0% intro APR for 18 billing cycles in branch, 12 online, with no annual fee",
+    "summary": "U.S. Bank launched the Business Shield Visa on Feb. 2, 2026, with a 0% intro APR on purchases and balance transfers for 18 billing cycles when applying in a branch and 12 when applying digitally, and no annual fee. The card includes the bank's Spend Management platform, 5% cash back on Travel Center bookings, a $50 annual credit after $5,000 in Travel Center bookings, and a $0-fee ExtendPay plan after the intro period. Anthony Merola, head of Bank Brand and Small Business Cards, called the extended intro APR \"industry-leading.\"",
+    "keyTakeaway": "U.S. Bank uses the branch as a pricing lever, giving in-person applicants six extra months at 0%, a play Wells Fargo's branch network could answer.",
+    "whyItMatters": "- Context: the archive shows BofA moved to a 15-month business card intro APR in September against Signify's 12, so U.S. Bank's 18 sets the top of the range.\n- Pairing a long 0% period with expense tools targets cash-flow-strapped owners, not rewards seekers.\n- Found in this month's sweep: it launched in February but wasn't in the archive.\n- Shiny should ask whether a branch-only intro APR extension for Signify is on the table and test it in banker channels.",
+    "sourceName": "U.S. Bank (press release)",
+    "sourceUrl": "https://ir.usbank.com/news-events/news/news-details/2026/U-S--Bank-Business-Shield-Visa-Card-Offers-Intro-0-APR-for-up-to-18-Billing-Cycles/default.aspx"
+  },
+  {
+    "date": "2026-12-03",
+    "publishedDate": "2026-12-02",
+    "vertical": "trustage",
+    "type": "client",
+    "title": "TruStage's Dec. 2 update: lending access back for ~700 more credit unions, and partners get 21 days before breach notices go out",
+    "summary": "In a Dec. 2 update to partners reported by Credit Union Daily, Chief Administrative Officer Greg Holman said TruStage has restored lending service access for about 700 more credit unions, while claims and servicing backlogs continue. The data investigation will take at least six to eight more weeks, with a progress update planned for mid-December, and TruStage will give partners 21 calendar days before notices go to affected individuals. Business Protection billing has resumed, same-day payments are offered for eligible life and AD&D claims, and the employer retirement contribution backlog is targeted for clearance by year-end.",
+    "keyTakeaway": "The 21-day heads-up before breach notices gives credit unions a defined window, and TruStage should fill it with ready-to-use member communications.",
+    "whyItMatters": "- Restored lending access and resumed billing are operational wins, but stated backlogs mean members may still feel delays.\n- The mid-December progress update is the next moment partners will judge TruStage.\n- Context: TruStage's Nov. 30 FAQ (archived) confirmed direct mail and email marketing for AD&D, Life and Auto remain paused.\n- Shiny should build a partner kit for the 21-day window: member FAQ, branch scripts and email templates.",
+    "sourceName": "Credit Union Daily",
+    "sourceUrl": "https://thecudaily.com/in-latest-update-trustage-says-its-restored-lending-services-for-approximately-700-cus-claims-servicing-backlogs-remain/"
+  },
+  {
+    "date": "2026-12-03",
+    "publishedDate": "2026-11-20",
+    "vertical": "trustage",
+    "type": "client",
+    "title": "TruStage says it \"came to a resolution\" with its July attacker, who promised to destroy the data; investigation still 6-8 weeks out",
+    "summary": "American Banker reported that TruStage disclosed on Nov. 19 that it \"came to a resolution\" with the attacker behind its July cyberattack, and that the attacker promised to destroy any data it took. TruStage's own investigation into whose data was taken is at least six to eight weeks from done, so credit unions can't yet give members or regulators definitive answers. The article argues any member data taken is protected chiefly by a criminal's promise.",
+    "keyTakeaway": "TruStage's data story now rests on an attacker's promise, so partners will judge it on how it handles notification, not on the resolution itself.",
+    "whyItMatters": "- Six to eight weeks from Nov. 19 points to early-to-mid January before credit unions can answer member and regulator questions.\n- American Banker framed the deal skeptically, which sets the tone for the trade coverage credit union executives read.\n- Shiny should help TruStage draft plain-language partner and member messaging now, before notices go out.",
+    "sourceName": "American Banker",
+    "sourceUrl": "https://www.americanbanker.com/news/trustage-struck-a-deal-with-its-attacker-what-did-it-buy"
+  },
+  {
+    "date": "2026-12-03",
+    "publishedDate": "2026-10-08",
+    "vertical": "trustage",
+    "type": "competitor",
+    "title": "Trupanion signs Simon Cowell, who bought policies for his four dogs, to front a pet insurance awareness push",
+    "summary": "Trupanion announced on Oct. 8 a partnership with Simon Cowell to raise awareness of pet insurance, including a series of media initiatives and a dedicated landing page on Trupanion.com. Cowell said he chose Trupanion after reviewing the company and bought a policy for each of his four dogs. The release says the U.S. and Canada have more than 180 million pets and fewer than 5% of people have pet insurance.",
+    "keyTakeaway": "Trupanion is using a celebrity's own purchase as proof, a trust-first tactic TruStage could adapt with real member stories while rebuilding trust.",
+    "whyItMatters": "- The pitch is that Cowell bought before endorsing, which answers the 'is it worth it' doubt directly.\n- Under 5% penetration means Trupanion is selling the category, not just its brand.\n- Found in this month's sweep: announced in October but not in the archive.\n- Shiny should consider recovery messaging that features credit union members who were paid, in their own words.",
+    "sourceName": "Trupanion via GlobeNewswire (Finviz)",
+    "sourceUrl": "https://finviz.com/news/400214/a-partnership-for-pets-simon-cowell-and-trupanion-team-up"
+  },
+  {
+    "date": "2026-12-03",
+    "publishedDate": "2026-02-11",
+    "vertical": "trustage",
+    "type": "competitor",
+    "title": "Truliant buys P1 Financial, an insurance premium finance lender with $500M+ in annual loan volume",
+    "summary": "Business North Carolina reported on Feb. 11, 2026, that Truliant Federal Credit Union bought P1 Financial Holding, an Atlanta-area company that lends to businesses so they can pay insurance premiums, for an undisclosed price. P1 has annual loan volume above $500 million, mostly for commercial excess and surplus policies, and had operated as a division of a Georgia credit union since 2016. Truliant Chief Credit Officer Anderson Langford said the deal helps diversify its \"product mix and risk management practices.\"",
+    "keyTakeaway": "A big credit union is buying insurance-adjacent businesses outright, a sign some partners may build their own capabilities rather than rely only on vendors.",
+    "whyItMatters": "- P1 is a commercial lender, not an insurer, so its direct overlap with TruStage's consumer products is limited.\n- Context: Truliant's $6B merger with Piedmont Advantage (archived) is also growing its scale.\n- Found in this month's sweep: announced in February but not in the archive.\n- Shiny should ask TruStage how it positions against credit unions that own insurance-related businesses directly.",
+    "sourceName": "Business North Carolina",
+    "sourceUrl": "https://businessnc.com/truliant-buys-finance-company-for-insurance-premiums/"
+  },
+  {
+    "date": "2026-12-02",
+    "publishedDate": "2026-12-02",
+    "vertical": "cards",
+    "type": "competitor",
+    "title": "Amex expands ChatGPT Wallet to ChatGPT Plus, letting AI agents check out with U.S. consumer and Small Business Cards",
+    "summary": "American Express said Dec. 2 that ChatGPT Wallet, its first Agentic Commerce Experiences (ACE) integration, is expanding from ChatGPT Pro, where it launched with dots on Nov. 13, to eligible U.S. ChatGPT Plus subscribers with access to dots. An AI agent browses for and prepares online purchases, and the Card Member approves the final cart before the agent completes checkout. Supported cards are American Express-issued U.S. Consumer and Small Business Cards; payment credentials are tokenized, Amex runs validation and risk checks, and cardholders keep their card's rewards, benefits and protections. EVP and Global Head of Innovation Luke Gebb said Amex wants Card Members \"to have the confidence to use their Amex Card in these new experiences.\"",
+    "keyTakeaway": "Amex has put its small business cards inside ChatGPT checkout, so whether a card works with AI shopping agents is now a live comparison point Signify needs an answer for.",
+    "whyItMatters": "- The release names Small Business Cards explicitly, so this is a business-card capability, not just a consumer perk.\n- Amex leads with trust (tokenized credentials, risk checks, rewards kept), the reassurance an owner needs before letting an agent spend.\n- Context: Brex's Fall Release (archived 12/1) and Square's agent tools (archived 11/17) show agent access becoming table stakes in business payments.\n- Shiny should ask Wells Fargo whether Signify (context: it runs on Mastercard) is enabled for agentic checkout and how that would be told to owners.",
+    "sourceName": "American Express newsroom",
+    "sourceUrl": "https://www.americanexpress.com/en-us/newsroom/technology-innovation/chatgpt-wallet-expands-to-more-amex-card-members/"
+  },
+  {
+    "date": "2026-12-02",
+    "publishedDate": "2026-11-30",
+    "vertical": "both",
+    "type": "trend",
+    "title": "Amex: an estimated 95 million shopped Small Business Saturday 2026, up 6%, reporting $15.3B spent at small retailers and restaurants",
+    "summary": "Amex's 2026 Small Business Saturday Consumer Insights Survey, conducted by Teneo among 2,751 U.S. adults on Nov. 29, estimates 95 million consumers shopped small on the 17th annual event, a 6% increase year over year, and reported about $15.3 billion in spending at small, independently owned retailers and restaurants. Among consumers aware of the day, 81% visited a small business in person, 63% strongly agree they will keep participating because of its community impact, and 57% strongly agree it encourages them to shop small year-round. Amex notes the figures are self-reported and do not reflect actual receipts, sales or Card Member spending. The release also promotes Amex's Business Savings Suite and free Shop Small marketing materials for businesses.",
+    "keyTakeawayCards": "Amex owns the biggest small business marketing moment of the year and uses it as proof for its cards, a halo Signify has to work around rather than compete with head-on.",
+    "whyItMattersCards": "- Amex founded the day in 2010 and the release doubles as a pitch for its Business Savings Suite and 190M+ merchant acceptance.\n- The figures are self-reported survey projections, not Card Member spend, so read them as marketing proof, not market data.\n- Context: J.D. Power ranked Amex No. 1 in small business card satisfaction for a sixth year the next day (archived 12/1), stacking SMB credibility in one week.\n- Shiny should explore an owner-centric moment Signify can own after the holidays, such as year-end bookkeeping or planning, instead of a Shop Small rival.",
+    "keyTakeawayMerchant": "Shoppers showed up in person on the year's biggest small-merchant day, so card-present acceptance stays central to Clover's holiday and post-holiday story.",
+    "whyItMattersMerchant": "- 81% of aware shoppers visited a small business in person, which is where Clover terminals do their work.\n- Context: Mastercard SpendingPulse showed in-store Black Friday sales up 3.8% (archived 11/30), consistent with a strong physical-store season.\n- Amex hands businesses free Shop Small materials and a Shop Small Map, putting its brand at the counter of merchants Clover serves.\n- Shiny should ask WF Merchant Services whether a January Clover message built on merchants' busiest days, such as reporting and repeat-customer tools, is planned.",
+    "sourceName": "American Express newsroom",
+    "sourceUrl": "https://www.americanexpress.com/en-us/newsroom/amex-for-business/small-business-saturday-2026-consumer-reported-spending/"
+  },
+  {
+    "date": "2026-12-02",
+    "publishedDate": "2026-10-22",
+    "vertical": "trustage",
+    "type": "competitor",
+    "title": "GEICO partners with Enterprise's Entegral to improve auto claims routing, repair coordination and customer updates",
+    "summary": "GEICO and Entegral, a claims technology subsidiary of Enterprise Mobility, announced a strategic partnership on Oct. 22. GEICO, which the release calls the third-largest U.S. auto insurer, is deploying Entegral's technology to route claims more efficiently, send clearer appointment communications and help customers choose repair providers with better information. The companies plan to align data, workflows, repair-network capabilities and mobility touchpoints for a more consistent experience from claim reporting through repair. GEICO chief claims officer Shane Wheeler said, \"With a 97% customer satisfaction rating, we know the standard our customers expect.\"",
+    "keyTakeaway": "GEICO is investing in claims communication as a competitive edge, the same ground where TruStage is trying to rebuild member trust after its outage.",
+    "whyItMatters": "- The partnership targets clearer appointment updates and visibility through repair, the parts of a claim customers feel most.\n- Context: GEICO's Q3 underwriting profit fell as it spent more on ads to win customers (archived 11/11), so it is pairing acquisition spend with service upgrades.\n- Context: TruStage's auto runs through Liberty Mutual, so the direct parallel is life and lending claims, where TruStage still reports backlogs (archived 11/18).\n- Shiny should ask TruStage what claim-status updates members and credit unions get today, and whether proactive updates could become a recovery proof point.",
+    "sourceName": "GEICO press release",
+    "sourceUrl": "https://www.geico.com/about/pressreleases/2026/20261022/"
+  },
   {
     "date": "2026-12-01",
     "publishedDate": "2026-12-01",
