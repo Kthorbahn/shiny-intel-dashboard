@@ -549,9 +549,71 @@
 
 <script>
 // date = date surfaced/added; publishedDate = actual article publication date
-const LAST_UPDATED = "2026-12-03";
-const LAST_CHECKED = "2026-12-03";
+const LAST_UPDATED = "2026-12-07";
+const LAST_CHECKED = "2026-12-07";
 const RESEARCH_DATA = [
+  {
+    "date": "2026-12-07",
+    "publishedDate": "2026-12-07",
+    "vertical": "both",
+    "type": "client",
+    "title": "California regulator scrutinizes Wells Fargo's AI-agent terms, which make customers \"solely responsible\" for what their agents do",
+    "summary": "Reuters reported Dec. 7 that California's consumer protection bureau is examining whether the largest U.S. banks unfairly hold customers responsible for losses tied to AI agents they connect to their accounts. Wells Fargo's online access agreement now says customers who give an AI agent access are \"solely responsible\" for its actions, that the bank will not investigate AI-related losses, and that agent use is \"AT YOUR OWN RISK.\" JPMorgan Chase, Citi and Bank of America have made similar changes, though Bank of America still allows AI agents to make credit card purchases. Rohit Chopra, secretary of the California Business and Consumer Services Agency, said \"Other states are going to look at this too\"; Wells Fargo did not respond to Reuters.",
+    "keyTakeawayCards": "Wells Fargo's AI-agent liability terms are now a regulatory story, and they sit awkwardly next to competitors inviting agents to spend on their cards.",
+    "whyItMattersCards": "- Reuters notes Bank of America still lets AI agents make credit card purchases, unlike the other banks it names.\n- Context: Amex expanded ChatGPT Wallet to ChatGPT Plus on Dec. 2 (archived card), selling agent checkout as a card feature.\n- Context: the archived Nov. 5 card covered these terms taking effect Nov. 24; California's review is the first state scrutiny of them reported in the archive.\n- Shiny should ask the Signify team where the card stands on agentic spending and keep AI messaging clear of liability promises until this settles.",
+    "keyTakeawayMerchant": "The bank's consumer terms treat AI agents as a customer risk, which complicates any Clover pitch selling merchants on agent-ready checkout.",
+    "whyItMattersMerchant": "- The Reuters scrutiny covers consumer account agreements only; no merchant-side terms are named.\n- Context: Fiserv joined Visa's Agentic Ready program for merchant acceptance in November (archived card), so Clover is moving toward agent-initiated payments.\n- Shiny should check whether Wells Fargo Merchant Services plans agentic-commerce messaging and flag the tension with the bank's consumer stance before it ships.",
+    "sourceName": "Reuters via Carrier Management",
+    "sourceUrl": "https://carriermanagement.com/news/2026/12/07/294596.htm"
+  },
+  {
+    "date": "2026-12-07",
+    "publishedDate": "2026-12-03",
+    "vertical": "finserv",
+    "type": "trend",
+    "title": "Corporate Insight's 2026 Bank Monitor Awards: Bank of America and Truist lead with four medals each; Wells Fargo takes two bronzes",
+    "summary": "Corporate Insight's 22nd annual Bank Monitor Awards gave Bank of America three golds and a silver, and Truist two golds, a silver and a bronze. Wells Fargo took bronze in Account Servicing for a \"broad set of servicing options, including international usage controls and subscription management,\" and shared bronze in Prospect Experience for its color-coded Compare Checking Accounts page and checking account quiz. Key trends named: banks moving relationship benefits into branded, tiered loyalty programs (PNC Premier Client, TD Premier), expanded scam-prevention tools, and passkey logins added by Capital One, U.S. Bank and American Express.",
+    "keyTakeaway": "An outside benchmark ranks Wells Fargo's digital experience behind Bank of America's, giving Shiny a credible yardstick for any Wells Fargo digital or acquisition brief.",
+    "whyItMatters": "- Bank of America won gold in Account Information and Profile & Settings and shared Money Movement gold with Chase; Wells Fargo medaled in neither.\n- Wells Fargo's Prospect Experience medal came from a compare page and quiz, a format Shiny could adapt for Signify or Clover acquisition pages.\n- The release covers consumer digital banking and does not mention small business.\n- Shiny should cite these rankings when pitching Wells Fargo digital work and ask whether Signify has a comparable compare-and-quiz flow.",
+    "sourceName": "GlobeNewswire (Corporate Insight)",
+    "sourceUrl": "https://globenewswire.com/news-release/2026/12/03/3415041/0/en/corporate-insight-releases-22nd-annual-bank-monitor-awards-recognizing-innovative-experiences-reviewing-key-banking-trends.html"
+  },
+  {
+    "date": "2026-12-04",
+    "publishedDate": "2026-12-04",
+    "vertical": "merchant",
+    "type": "trend",
+    "title": "Fiserv Small Business Index, November: sales up 1.6% on a 3.3% bigger average ticket as transactions fall 1.7%, and restaurants slip",
+    "summary": "Fiserv's November Small Business Index shows small business sales up 1.6% year over year, with average ticket up 3.3% and transactions down 1.7%. Black Friday through Cyber Monday sales fell 0.6%, with Black Friday retail down 2.0%, though the Saturday and Sunday of the weekend grew. Food services and drinking places fell 0.7% on 2.6% fewer transactions, and limited-service restaurants dropped 2.1% with visits down 3.7%. Fiserv's chief data officer Prasanna Dhore said consumers are \"more deliberate, making fewer trips but spending more per purchase.\"",
+    "keyTakeaway": "Small business growth is now coming from bigger tickets, not more customers, and restaurants, Clover's core vertical, are the weakest spot heading into December.",
+    "whyItMatters": "- Context: October's index showed sales up 2.3%, so November's 1.6% is a step down even with the holiday weekend.\n- Quick-service restaurants losing 3.7% of visits is exactly the merchant segment Toast and Square are fighting hardest for.\n- Accommodation (+10.8%) and health and personal care (+4.5%) are the bright spots worth testing in merchant targeting.\n- Shiny should frame Clover messaging around helping owners win back visits (loyalty, online ordering), not just faster checkout.",
+    "sourceName": "eCommerce Paradise (reporting Fiserv Small Business Index)",
+    "sourceUrl": "https://ecommerceparadise.com/fiserv-small-business-tickets-rise"
+  },
+  {
+    "date": "2026-12-04",
+    "publishedDate": "2026-12-02",
+    "vertical": "merchant",
+    "type": "competitor",
+    "title": "Toast publishes 2026 reservation trends from Toast Tables: bookings up 3%, solo dining up 25%, and 40% booked same-day",
+    "summary": "Toast released reservation data from Toast Tables comparing Jan. 1 to Sept. 30 of 2026 with the same period in 2025. Reservations rose 3%, single-diner reservations rose 25% from a small base, Saturdays grew 6% to 29% of bookings, and Fridays fell 2%. Forty percent of reservations are made the same day, 19% are cancelled (flat with 2025), and average waitlist time fell 6% to 8 minutes. Toast cited about 189,000 locations as of Sept. 30, 2026.",
+    "keyTakeaway": "Toast is turning its front-of-house data into press-ready proof points, which positions it as the restaurant expert and puts Clover's restaurant story on the defensive.",
+    "whyItMatters": "- Releasing trend data under the Toast name is a content-marketing play that earns coverage, not a product launch.\n- Same-day booking (40%) and a 19% cancellation rate are operator pain points Clover can speak to with its own reservations and waitlist partners.\n- Context: Toast and Square both deepened reservation-data ties in August (archived card), so reservations are now a live competitive front.\n- Shiny should ask Wells Fargo Merchant Services whether Clover data could support a similar restaurant insight series.",
+    "sourceName": "Toast via Business Wire (Yahoo Finance)",
+    "sourceUrl": "https://finance.yahoo.com/small-business/articles/toast-2026-restaurant-reservation-trends-130000176.html"
+  },
+  {
+    "date": "2026-12-04",
+    "publishedDate": "2026-12-03",
+    "vertical": "trustage",
+    "type": "trend",
+    "title": "New York finalizes rule requiring prior approval for every auto insurance rate increase, ending flex-rating",
+    "summary": "New York's Department of Financial Services finalized a rule requiring private passenger auto insurers to get prior approval for any rate increase, replacing flex-rating, which allowed up to two increases a year totaling under 5% without approval. The state budget's reforms also ban rating on homeownership, occupation, education or zip code and require insurers to return \"excess profits.\" Acting Superintendent Kaitlin Asrow said the changes \"create greater transparency and oversight of auto insurance rates,\" while unnamed trade groups said flexibility helps keep the market competitive. The Citizens Budget Commission estimates the provisions should cut a New York driver's premium by about 10%.",
+    "keyTakeaway": "New York just made auto pricing slower and more political, which squeezes GEICO and Progressive in a big state and raises the bar for any auto message built on price.",
+    "whyItMatters": "- Insurers lose the ability to adjust New York auto rates quickly, so price-led acquisition there gets harder.\n- Excess-profit refunds put insurer margins in the headlines; the article notes Progressive returned nearly $1B to Florida policyholders in 2025.\n- Context: TruStage's credit union FAQ (archived 11/30) says its Auto marketing is paused, so this is a watch item, not an immediate brief.\n- Shiny should ask TruStage whether its auto partners have New York credit union members affected before Auto marketing resumes.",
+    "sourceName": "Insurance Journal",
+    "sourceUrl": "https://insurancejournal.com/news/east/2026/12/03/894378.htm"
+  },
   {
     "date": "2026-12-03",
     "publishedDate": "2026-12-02",
